@@ -26,12 +26,7 @@ Its build on the 11ty framework with netlifycms enabled for online editing
 
 
 ## Quick start
-
-0. get 11ty
-
-```
-npm install -g @11ty/eleventy
-```
+0 get repo ;)
 
 1. install saga
 
@@ -51,6 +46,14 @@ http://localhost:8080
 
 ```
 npm run build
+```
+
+## Setup local dev
+
+create .env 
+```
+ELEVENTY_ENV="dev" #dev or prod
+SITE_URL="http://localhost:8080"
 ```
 
 ## CMS -Netlify CMS
