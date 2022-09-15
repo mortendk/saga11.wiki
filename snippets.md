@@ -1,3 +1,6 @@
+```
+{{ collections.all[0].template.templateData.globalData | debugpretty('global') | safe }}
+```
 # Shortcodes Images
 
 Return an image url 
